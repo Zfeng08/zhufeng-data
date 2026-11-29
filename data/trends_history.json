@@ -1,136 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-30",
-      "repos": [
-        {
-          "full_name": "pbakaus/impeccable",
-          "stars": 95979,
-          "stars_today": 2870
-        },
-        {
-          "full_name": "hmjz100/LinkSwift",
-          "stars": 36407,
-          "stars_today": 2058
-        },
-        {
-          "full_name": "HKUDS/DeepTutor",
-          "stars": 50889,
-          "stars_today": 1930
-        },
-        {
-          "full_name": "togg53192-cmd/jailbreaks",
-          "stars": 9612,
-          "stars_today": 1594
-        },
-        {
-          "full_name": "vectorize-io/hindsight",
-          "stars": 56315,
-          "stars_today": 1454
-        },
-        {
-          "full_name": "milind-soni/OpenMausBot",
-          "stars": 7735,
-          "stars_today": 1199
-        },
-        {
-          "full_name": "elayadesign/ai-design-skills",
-          "stars": 12516,
-          "stars_today": 1187
-        },
-        {
-          "full_name": "Leonxlnx/taste-skill",
-          "stars": 105798,
-          "stars_today": 1131
-        },
-        {
-          "full_name": "JetBrains/thinkrail",
-          "stars": 6215,
-          "stars_today": 1117
-        },
-        {
-          "full_name": "obra/superpowers",
-          "stars": 308886,
-          "stars_today": 1034
-        },
-        {
-          "full_name": "affaan-m/ECC",
-          "stars": 292908,
-          "stars_today": 987
-        },
-        {
-          "full_name": "YuJunZhiXue/dsh-purge",
-          "stars": 13362,
-          "stars_today": 954
-        },
-        {
-          "full_name": "ruvnet/RuView",
-          "stars": 101646,
-          "stars_today": 849
-        },
-        {
-          "full_name": "nightly-labs/openbot",
-          "stars": 4053,
-          "stars_today": 709
-        },
-        {
-          "full_name": "AgriciDaniel/claude-seo",
-          "stars": 24146,
-          "stars_today": 682
-        },
-        {
-          "full_name": "rohitg00/ai-engineering-from-scratch",
-          "stars": 75634,
-          "stars_today": 443
-        },
-        {
-          "full_name": "macro-inc/macro",
-          "stars": 5665,
-          "stars_today": 379
-        },
-        {
-          "full_name": "Donchitos/Claude-Code-Game-Studios",
-          "stars": 29650,
-          "stars_today": 353
-        },
-        {
-          "full_name": "thedotmack/claude-mem",
-          "stars": 105098,
-          "stars_today": 336
-        },
-        {
-          "full_name": "github/spec-kit",
-          "stars": 143987,
-          "stars_today": 335
-        },
-        {
-          "full_name": "KeygraphHQ/shannon",
-          "stars": 50470,
-          "stars_today": 334
-        },
-        {
-          "full_name": "addyosmani/agent-skills",
-          "stars": 111812,
-          "stars_today": 305
-        },
-        {
-          "full_name": "clash-verge-rev/clash-verge-rev",
-          "stars": 155015,
-          "stars_today": 295
-        },
-        {
-          "full_name": "JuliusBrussee/caveman",
-          "stars": 116177,
-          "stars_today": 295
-        },
-        {
-          "full_name": "rlaope/oh-my-hermes",
-          "stars": 4893,
-          "stars_today": 267
-        }
-      ]
-    },
-    {
       "date": "2026-10-31",
       "repos": [
         {
@@ -3897,6 +3767,136 @@
           "full_name": "microsoft/markitdown",
           "stars": 198802,
           "stars_today": 167
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "repos": [
+        {
+          "full_name": "elementalsouls/Claude-BugHunter",
+          "stars": 27724,
+          "stars_today": 1367
+        },
+        {
+          "full_name": "mjmirza/app-store-compliance",
+          "stars": 8850,
+          "stars_today": 908
+        },
+        {
+          "full_name": "obra/superpowers",
+          "stars": 329370,
+          "stars_today": 819
+        },
+        {
+          "full_name": "DietrichGebert/ponytail",
+          "stars": 201027,
+          "stars_today": 817
+        },
+        {
+          "full_name": "firecrawl/firecrawl",
+          "stars": 212531,
+          "stars_today": 717
+        },
+        {
+          "full_name": "affaan-m/ECC",
+          "stars": 312660,
+          "stars_today": 700
+        },
+        {
+          "full_name": "XiaoYouChR/Ghost-Downloader-3",
+          "stars": 20735,
+          "stars_today": 654
+        },
+        {
+          "full_name": "HKUDS/CLI-Anything",
+          "stars": 67766,
+          "stars_today": 561
+        },
+        {
+          "full_name": "github/spec-kit",
+          "stars": 152791,
+          "stars_today": 516
+        },
+        {
+          "full_name": "mvanhorn/last30days-skill",
+          "stars": 77039,
+          "stars_today": 513
+        },
+        {
+          "full_name": "zhouxiaoka/autoclip",
+          "stars": 18329,
+          "stars_today": 513
+        },
+        {
+          "full_name": "toeverything/AFFiNE",
+          "stars": 80057,
+          "stars_today": 498
+        },
+        {
+          "full_name": "cathrynlavery/diagram-design",
+          "stars": 75122,
+          "stars_today": 495
+        },
+        {
+          "full_name": "jingyaogong/minimind",
+          "stars": 72692,
+          "stars_today": 395
+        },
+        {
+          "full_name": "NYLLON-SOFTWARE/SignuDoc",
+          "stars": 3735,
+          "stars_today": 315
+        },
+        {
+          "full_name": "google-labs-code/stitch-skills",
+          "stars": 14012,
+          "stars_today": 293
+        },
+        {
+          "full_name": "Tracer-Cloud/opensre",
+          "stars": 16506,
+          "stars_today": 272
+        },
+        {
+          "full_name": "anomalyco/opencode",
+          "stars": 229879,
+          "stars_today": 250
+        },
+        {
+          "full_name": "earendil-works/pi",
+          "stars": 124604,
+          "stars_today": 233
+        },
+        {
+          "full_name": "cursor/plugins",
+          "stars": 20247,
+          "stars_today": 215
+        },
+        {
+          "full_name": "phone-harness/phone-harness",
+          "stars": 6383,
+          "stars_today": 211
+        },
+        {
+          "full_name": "p-e-w/heretic",
+          "stars": 43822,
+          "stars_today": 207
+        },
+        {
+          "full_name": "colbymchenry/codegraph",
+          "stars": 79110,
+          "stars_today": 170
+        },
+        {
+          "full_name": "google-research/paper-orchestra",
+          "stars": 6810,
+          "stars_today": 162
+        },
+        {
+          "full_name": "superdesigndev/treg",
+          "stars": 9892,
+          "stars_today": 139
         }
       ]
     }
