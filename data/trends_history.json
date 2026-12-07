@@ -1,136 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-06",
-      "repos": [
-        {
-          "full_name": "NVIDIA/auto-ontology",
-          "stars": 7997,
-          "stars_today": 2679
-        },
-        {
-          "full_name": "vercel-labs/agent-desktop",
-          "stars": 17434,
-          "stars_today": 2173
-        },
-        {
-          "full_name": "mattpocock/skills",
-          "stars": 315841,
-          "stars_today": 2071
-        },
-        {
-          "full_name": "pingdotgg/t3code",
-          "stars": 48722,
-          "stars_today": 1879
-        },
-        {
-          "full_name": "D4Vinci/Scrapling",
-          "stars": 98407,
-          "stars_today": 1655
-        },
-        {
-          "full_name": "pbakaus/impeccable",
-          "stars": 104244,
-          "stars_today": 1280
-        },
-        {
-          "full_name": "HunYiSage/dsh-purge",
-          "stars": 19553,
-          "stars_today": 1081
-        },
-        {
-          "full_name": "JiaFeiMiao-K-Cat/DiscImageStudio",
-          "stars": 7513,
-          "stars_today": 984
-        },
-        {
-          "full_name": "harry0703/MoneyPrinterTurbo",
-          "stars": 139976,
-          "stars_today": 974
-        },
-        {
-          "full_name": "floci-io/floci",
-          "stars": 30641,
-          "stars_today": 779
-        },
-        {
-          "full_name": "github/spec-kit",
-          "stars": 148011,
-          "stars_today": 674
-        },
-        {
-          "full_name": "scenario-labs/skills",
-          "stars": 3271,
-          "stars_today": 667
-        },
-        {
-          "full_name": "garrytan/gstack",
-          "stars": 140200,
-          "stars_today": 612
-        },
-        {
-          "full_name": "max-sixty/worktrunk",
-          "stars": 11672,
-          "stars_today": 546
-        },
-        {
-          "full_name": "The-PR-Agent/pr-agent",
-          "stars": 15164,
-          "stars_today": 442
-        },
-        {
-          "full_name": "crmne/zapfast",
-          "stars": 3171,
-          "stars_today": 296
-        },
-        {
-          "full_name": "longbridge/gpui-kit",
-          "stars": 19510,
-          "stars_today": 285
-        },
-        {
-          "full_name": "clash-verge-rev/clash-verge-rev",
-          "stars": 156637,
-          "stars_today": 246
-        },
-        {
-          "full_name": "Usagi-org/ai-goofish-monitor",
-          "stars": 18012,
-          "stars_today": 240
-        },
-        {
-          "full_name": "microsoft/VibeVoice",
-          "stars": 56270,
-          "stars_today": 223
-        },
-        {
-          "full_name": "liguobao/ds-harness-remote",
-          "stars": 2006,
-          "stars_today": 215
-        },
-        {
-          "full_name": "tembo/voxl",
-          "stars": 1251,
-          "stars_today": 214
-        },
-        {
-          "full_name": "google/skills",
-          "stars": 22545,
-          "stars_today": 211
-        },
-        {
-          "full_name": "derv82/wifit3",
-          "stars": 3368,
-          "stars_today": 206
-        },
-        {
-          "full_name": "tester-army/e2e",
-          "stars": 13356,
-          "stars_today": 193
-        }
-      ]
-    },
-    {
       "date": "2026-11-07",
       "repos": [
         {
@@ -3897,6 +3767,136 @@
           "full_name": "ArnasDon/wacrm",
           "stars": 3369,
           "stars_today": 167
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "repos": [
+        {
+          "full_name": "RinDig/icm-architect",
+          "stars": 7820,
+          "stars_today": 2723
+        },
+        {
+          "full_name": "Niko1221/Strata",
+          "stars": 55246,
+          "stars_today": 1170
+        },
+        {
+          "full_name": "thesysdev/openui",
+          "stars": 19921,
+          "stars_today": 1056
+        },
+        {
+          "full_name": "Alishahryar1/free-claude-code",
+          "stars": 77893,
+          "stars_today": 736
+        },
+        {
+          "full_name": "Infisical/infisical",
+          "stars": 32811,
+          "stars_today": 702
+        },
+        {
+          "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "stars": 160137,
+          "stars_today": 606
+        },
+        {
+          "full_name": "dmtrKovalenko/fframes",
+          "stars": 6193,
+          "stars_today": 480
+        },
+        {
+          "full_name": "unslothai/unsloth",
+          "stars": 81873,
+          "stars_today": 476
+        },
+        {
+          "full_name": "andrewyng/openworker",
+          "stars": 21732,
+          "stars_today": 427
+        },
+        {
+          "full_name": "ChromeDevTools/chrome-devtools-mcp",
+          "stars": 61559,
+          "stars_today": 405
+        },
+        {
+          "full_name": "ArnasDon/wacrm",
+          "stars": 3763,
+          "stars_today": 357
+        },
+        {
+          "full_name": "jundot/omlx",
+          "stars": 24885,
+          "stars_today": 306
+        },
+        {
+          "full_name": "jesdga95/basalt",
+          "stars": 3715,
+          "stars_today": 304
+        },
+        {
+          "full_name": "bitcoin/bitcoin",
+          "stars": 91942,
+          "stars_today": 276
+        },
+        {
+          "full_name": "Hao0321/Editkin",
+          "stars": 1266,
+          "stars_today": 269
+        },
+        {
+          "full_name": "ethanplusai/sellbird",
+          "stars": 8839,
+          "stars_today": 242
+        },
+        {
+          "full_name": "cursor/plugins",
+          "stars": 22205,
+          "stars_today": 238
+        },
+        {
+          "full_name": "cheaper-inference/OmniRoute",
+          "stars": 92703,
+          "stars_today": 221
+        },
+        {
+          "full_name": "donutbrowser/donutbrowser",
+          "stars": 4846,
+          "stars_today": 213
+        },
+        {
+          "full_name": "TauricResearch/TradingAgents",
+          "stars": 125678,
+          "stars_today": 161
+        },
+        {
+          "full_name": "every-app/open-seo",
+          "stars": 29942,
+          "stars_today": 161
+        },
+        {
+          "full_name": "figma/mcp-server-guide",
+          "stars": 2484,
+          "stars_today": 160
+        },
+        {
+          "full_name": "LadybirdBrowser/ladybird",
+          "stars": 70851,
+          "stars_today": 159
+        },
+        {
+          "full_name": "ollama/ollama",
+          "stars": 189437,
+          "stars_today": 146
+        },
+        {
+          "full_name": "karpathy/autoresearch",
+          "stars": 101552,
+          "stars_today": 139
         }
       ]
     }
