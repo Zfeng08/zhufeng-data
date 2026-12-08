@@ -1,136 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-07",
-      "repos": [
-        {
-          "full_name": "cloudflare/security-audit-skill",
-          "stars": 64494,
-          "stars_today": 2548
-        },
-        {
-          "full_name": "mattpocock/skills",
-          "stars": 316983,
-          "stars_today": 2070
-        },
-        {
-          "full_name": "NVIDIA/auto-ontology",
-          "stars": 9389,
-          "stars_today": 2015
-        },
-        {
-          "full_name": "sherlock-project/sherlock",
-          "stars": 98922,
-          "stars_today": 1761
-        },
-        {
-          "full_name": "D4Vinci/Scrapling",
-          "stars": 98979,
-          "stars_today": 1324
-        },
-        {
-          "full_name": "stablyai/orca",
-          "stars": 118026,
-          "stars_today": 1155
-        },
-        {
-          "full_name": "microsoft/VibeVoice",
-          "stars": 56544,
-          "stars_today": 1004
-        },
-        {
-          "full_name": "vercel-labs/agent-browser",
-          "stars": 46349,
-          "stars_today": 622
-        },
-        {
-          "full_name": "google/skills",
-          "stars": 22969,
-          "stars_today": 534
-        },
-        {
-          "full_name": "ConardLi/garden-skills",
-          "stars": 14557,
-          "stars_today": 518
-        },
-        {
-          "full_name": "max-sixty/worktrunk",
-          "stars": 11841,
-          "stars_today": 422
-        },
-        {
-          "full_name": "Anil-matcha/Open-Generative-AI",
-          "stars": 32860,
-          "stars_today": 398
-        },
-        {
-          "full_name": "lz4/lz4",
-          "stars": 12657,
-          "stars_today": 315
-        },
-        {
-          "full_name": "zed-industries/zed",
-          "stars": 93875,
-          "stars_today": 306
-        },
-        {
-          "full_name": "microsoft/vscode",
-          "stars": 195086,
-          "stars_today": 301
-        },
-        {
-          "full_name": "react/react",
-          "stars": 252315,
-          "stars_today": 248
-        },
-        {
-          "full_name": "elder-plinius/T3MP3ST",
-          "stars": 6958,
-          "stars_today": 242
-        },
-        {
-          "full_name": "lobehub/lobehub",
-          "stars": 84278,
-          "stars_today": 209
-        },
-        {
-          "full_name": "kubernetes/kubernetes",
-          "stars": 128880,
-          "stars_today": 201
-        },
-        {
-          "full_name": "meta/astryx",
-          "stars": 14076,
-          "stars_today": 198
-        },
-        {
-          "full_name": "pandas-dev/pandas",
-          "stars": 50509,
-          "stars_today": 194
-        },
-        {
-          "full_name": "rust-lang/rust",
-          "stars": 121540,
-          "stars_today": 192
-        },
-        {
-          "full_name": "nodejs/node",
-          "stars": 123390,
-          "stars_today": 192
-        },
-        {
-          "full_name": "golang/go",
-          "stars": 139763,
-          "stars_today": 180
-        },
-        {
-          "full_name": "astral-sh/ruff",
-          "stars": 50764,
-          "stars_today": 169
-        }
-      ]
-    },
-    {
       "date": "2026-11-08",
       "repos": [
         {
@@ -3897,6 +3767,136 @@
           "full_name": "karpathy/autoresearch",
           "stars": 101552,
           "stars_today": 139
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "repos": [
+        {
+          "full_name": "RinDig/icm-architect",
+          "stars": 9588,
+          "stars_today": 1704
+        },
+        {
+          "full_name": "magnitudedev/magnitude",
+          "stars": 12408,
+          "stars_today": 1416
+        },
+        {
+          "full_name": "tt-a1i/archify",
+          "stars": 106121,
+          "stars_today": 1296
+        },
+        {
+          "full_name": "thesysdev/openui",
+          "stars": 21169,
+          "stars_today": 1182
+        },
+        {
+          "full_name": "affaan-m/ECC",
+          "stars": 318987,
+          "stars_today": 1058
+        },
+        {
+          "full_name": "flectar/mail",
+          "stars": 3445,
+          "stars_today": 932
+        },
+        {
+          "full_name": "Panniantong/Agent-Reach",
+          "stars": 118564,
+          "stars_today": 809
+        },
+        {
+          "full_name": "BitterSecurity/Decepticon",
+          "stars": 8906,
+          "stars_today": 713
+        },
+        {
+          "full_name": "jesdga95/basalt",
+          "stars": 4366,
+          "stars_today": 616
+        },
+        {
+          "full_name": "jackwener/OpenCLI",
+          "stars": 32545,
+          "stars_today": 576
+        },
+        {
+          "full_name": "unslothai/unsloth",
+          "stars": 82354,
+          "stars_today": 464
+        },
+        {
+          "full_name": "Infisical/infisical",
+          "stars": 33291,
+          "stars_today": 458
+        },
+        {
+          "full_name": "avelino/awesome-go",
+          "stars": 198390,
+          "stars_today": 407
+        },
+        {
+          "full_name": "ChromeDevTools/chrome-devtools-mcp",
+          "stars": 61994,
+          "stars_today": 400
+        },
+        {
+          "full_name": "trycua/cua",
+          "stars": 35057,
+          "stars_today": 342
+        },
+        {
+          "full_name": "langbot-app/LangBot",
+          "stars": 20000,
+          "stars_today": 338
+        },
+        {
+          "full_name": "ayghri/i-have-adhd",
+          "stars": 65413,
+          "stars_today": 337
+        },
+        {
+          "full_name": "vinta/awesome-python",
+          "stars": 338755,
+          "stars_today": 295
+        },
+        {
+          "full_name": "rustdesk/rustdesk",
+          "stars": 133971,
+          "stars_today": 278
+        },
+        {
+          "full_name": "alibaba/open-code-review",
+          "stars": 58841,
+          "stars_today": 263
+        },
+        {
+          "full_name": "ZhuLinsen/daily_stock_analysis",
+          "stars": 76788,
+          "stars_today": 245
+        },
+        {
+          "full_name": "andrewyng/openworker",
+          "stars": 22011,
+          "stars_today": 241
+        },
+        {
+          "full_name": "rohitg00/ai-engineering-from-scratch",
+          "stars": 82151,
+          "stars_today": 219
+        },
+        {
+          "full_name": "jaredpalmer/kev",
+          "stars": 10510,
+          "stars_today": 184
+        },
+        {
+          "full_name": "GopeedLab/gopeed",
+          "stars": 29272,
+          "stars_today": 155
         }
       ]
     }
