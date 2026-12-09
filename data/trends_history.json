@@ -1,136 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-08",
-      "repos": [
-        {
-          "full_name": "morluto/rea",
-          "stars": 441777,
-          "stars_today": 3286
-        },
-        {
-          "full_name": "cloudflare/security-audit-skill",
-          "stars": 66099,
-          "stars_today": 2085
-        },
-        {
-          "full_name": "milind-soni/OpenMausBot",
-          "stars": 17384,
-          "stars_today": 1955
-        },
-        {
-          "full_name": "sherlock-project/sherlock",
-          "stars": 101200,
-          "stars_today": 1766
-        },
-        {
-          "full_name": "NVIDIA/auto-ontology",
-          "stars": 9880,
-          "stars_today": 1155
-        },
-        {
-          "full_name": "zed-industries/zed",
-          "stars": 94372,
-          "stars_today": 1114
-        },
-        {
-          "full_name": "mattpocock/skills",
-          "stars": 317989,
-          "stars_today": 1100
-        },
-        {
-          "full_name": "stablyai/orca",
-          "stars": 118790,
-          "stars_today": 931
-        },
-        {
-          "full_name": "google/skills",
-          "stars": 23548,
-          "stars_today": 443
-        },
-        {
-          "full_name": "anthropics/skills",
-          "stars": 188979,
-          "stars_today": 390
-        },
-        {
-          "full_name": "jamiepine/voicebox",
-          "stars": 60036,
-          "stars_today": 378
-        },
-        {
-          "full_name": "astral-sh/ruff",
-          "stars": 51043,
-          "stars_today": 350
-        },
-        {
-          "full_name": "rust-lang/rust",
-          "stars": 121610,
-          "stars_today": 346
-        },
-        {
-          "full_name": "microsoft/vscode",
-          "stars": 195165,
-          "stars_today": 325
-        },
-        {
-          "full_name": "prometheus/prometheus",
-          "stars": 67500,
-          "stars_today": 322
-        },
-        {
-          "full_name": "cheaper-inference/OmniRoute",
-          "stars": 85522,
-          "stars_today": 322
-        },
-        {
-          "full_name": "angular/angular",
-          "stars": 101466,
-          "stars_today": 305
-        },
-        {
-          "full_name": "react/react",
-          "stars": 252394,
-          "stars_today": 283
-        },
-        {
-          "full_name": "garrytan/gstack",
-          "stars": 140694,
-          "stars_today": 280
-        },
-        {
-          "full_name": "microsoft/VibeVoice",
-          "stars": 56729,
-          "stars_today": 245
-        },
-        {
-          "full_name": "JuliusBrussee/caveman",
-          "stars": 118209,
-          "stars_today": 205
-        },
-        {
-          "full_name": "donnemartin/system-design-primer",
-          "stars": 377290,
-          "stars_today": 192
-        },
-        {
-          "full_name": "ranxianglei/billion-context",
-          "stars": 4757,
-          "stars_today": 191
-        },
-        {
-          "full_name": "vercel-labs/agent-browser",
-          "stars": 47058,
-          "stars_today": 190
-        },
-        {
-          "full_name": "mbillow/localthings",
-          "stars": 1109,
-          "stars_today": 186
-        }
-      ]
-    },
-    {
       "date": "2026-11-09",
       "repos": [
         {
@@ -3897,6 +3767,136 @@
           "full_name": "GopeedLab/gopeed",
           "stars": 29272,
           "stars_today": 155
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "repos": [
+        {
+          "full_name": "stablyai/orca",
+          "stars": 168522,
+          "stars_today": 3082
+        },
+        {
+          "full_name": "magnitudedev/magnitude",
+          "stars": 14104,
+          "stars_today": 1585
+        },
+        {
+          "full_name": "hindsightai/hindsight",
+          "stars": 66977,
+          "stars_today": 1563
+        },
+        {
+          "full_name": "affaan-m/ECC",
+          "stars": 319901,
+          "stars_today": 1192
+        },
+        {
+          "full_name": "tt-a1i/archify",
+          "stars": 106618,
+          "stars_today": 1148
+        },
+        {
+          "full_name": "RinDig/icm-architect",
+          "stars": 10401,
+          "stars_today": 842
+        },
+        {
+          "full_name": "flectar/mail",
+          "stars": 3673,
+          "stars_today": 825
+        },
+        {
+          "full_name": "thesysdev/openui",
+          "stars": 21926,
+          "stars_today": 767
+        },
+        {
+          "full_name": "BitterSecurity/Decepticon",
+          "stars": 9543,
+          "stars_today": 602
+        },
+        {
+          "full_name": "ChromeDevTools/chrome-devtools-mcp",
+          "stars": 62652,
+          "stars_today": 577
+        },
+        {
+          "full_name": "jackwener/OpenCLI",
+          "stars": 32994,
+          "stars_today": 474
+        },
+        {
+          "full_name": "ruvnet/ruflo",
+          "stars": 83649,
+          "stars_today": 470
+        },
+        {
+          "full_name": "PurpleDoubleD/locally-uncensored",
+          "stars": 5830,
+          "stars_today": 463
+        },
+        {
+          "full_name": "monid-ai/monid",
+          "stars": 6825,
+          "stars_today": 437
+        },
+        {
+          "full_name": "avelino/awesome-go",
+          "stars": 198599,
+          "stars_today": 395
+        },
+        {
+          "full_name": "unslothai/unsloth",
+          "stars": 82707,
+          "stars_today": 344
+        },
+        {
+          "full_name": "THU-MAIC/OpenMAIC",
+          "stars": 46448,
+          "stars_today": 319
+        },
+        {
+          "full_name": "prettier/prettier",
+          "stars": 52805,
+          "stars_today": 289
+        },
+        {
+          "full_name": "langbot-app/LangBot",
+          "stars": 20322,
+          "stars_today": 282
+        },
+        {
+          "full_name": "alibaba/open-code-review",
+          "stars": 59037,
+          "stars_today": 278
+        },
+        {
+          "full_name": "goharbor/harbor",
+          "stars": 30150,
+          "stars_today": 274
+        },
+        {
+          "full_name": "rustdesk/rustdesk",
+          "stars": 134222,
+          "stars_today": 256
+        },
+        {
+          "full_name": "ethanplusai/sellbird",
+          "stars": 9410,
+          "stars_today": 241
+        },
+        {
+          "full_name": "github/spec-kit",
+          "stars": 154713,
+          "stars_today": 240
+        },
+        {
+          "full_name": "genspark-ai/genoffice",
+          "stars": 13724,
+          "stars_today": 227
         }
       ]
     }
