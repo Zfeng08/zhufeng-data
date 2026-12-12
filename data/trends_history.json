@@ -3774,129 +3774,129 @@
       "date": "2026-12-12",
       "repos": [
         {
-          "full_name": "stablyai/orca",
-          "stars": 175344,
-          "stars_today": 3200
-        },
-        {
-          "full_name": "langbot-app/LangBot",
-          "stars": 22830,
-          "stars_today": 1555
-        },
-        {
-          "full_name": "magnitudedev/magnitude",
-          "stars": 17359,
-          "stars_today": 1473
+          "full_name": "twobirdsfly/Hentai-Park",
+          "stars": 9415,
+          "stars_today": 1638
         },
         {
           "full_name": "BaaRai/ARTEX",
-          "stars": 37767,
-          "stars_today": 1370
-        },
-        {
-          "full_name": "XiaomingX/ai-money-maker-handbook",
-          "stars": 11980,
-          "stars_today": 1312
-        },
-        {
-          "full_name": "hindsightai/hindsight",
-          "stars": 70603,
-          "stars_today": 1288
-        },
-        {
-          "full_name": "pingdotgg/t3code",
-          "stars": 96749,
-          "stars_today": 1218
-        },
-        {
-          "full_name": "zed-industries/gpui",
-          "stars": 5235,
-          "stars_today": 1078
-        },
-        {
-          "full_name": "PurpleDoubleD/locally-uncensored",
-          "stars": 7933,
-          "stars_today": 1036
-        },
-        {
-          "full_name": "koala73/worldmonitor",
-          "stars": 92784,
-          "stars_today": 673
-        },
-        {
-          "full_name": "DietrichGebert/ponytail",
-          "stars": 209093,
-          "stars_today": 645
-        },
-        {
-          "full_name": "xtool-org/xtool",
-          "stars": 17308,
-          "stars_today": 531
-        },
-        {
-          "full_name": "usemoss/moss",
-          "stars": 4498,
-          "stars_today": 516
-        },
-        {
-          "full_name": "serhii-londar/open-source-mac-os-apps",
-          "stars": 52245,
-          "stars_today": 498
-        },
-        {
-          "full_name": "mksglu/context-mode",
-          "stars": 36392,
-          "stars_today": 469
-        },
-        {
-          "full_name": "BitterSecurity/Decepticon",
-          "stars": 10944,
-          "stars_today": 461
+          "stars": 38770,
+          "stars_today": 1501
         },
         {
           "full_name": "cloudflare/security-audit-skill",
-          "stars": 84786,
-          "stars_today": 453
+          "stars": 85994,
+          "stars_today": 1418
+        },
+        {
+          "full_name": "Ray-lea/Argus",
+          "stars": 15712,
+          "stars_today": 1408
+        },
+        {
+          "full_name": "mksglu/context-mode",
+          "stars": 37562,
+          "stars_today": 1273
+        },
+        {
+          "full_name": "DietrichGebert/ponytail",
+          "stars": 210174,
+          "stars_today": 1110
+        },
+        {
+          "full_name": "hindsightai/hindsight",
+          "stars": 71699,
+          "stars_today": 1059
+        },
+        {
+          "full_name": "langbot-app/LangBot",
+          "stars": 23687,
+          "stars_today": 926
+        },
+        {
+          "full_name": "magnitudedev/magnitude",
+          "stars": 18140,
+          "stars_today": 836
+        },
+        {
+          "full_name": "zed-industries/gpui",
+          "stars": 5791,
+          "stars_today": 648
+        },
+        {
+          "full_name": "koala73/worldmonitor",
+          "stars": 93321,
+          "stars_today": 608
+        },
+        {
+          "full_name": "serhii-londar/open-source-mac-os-apps",
+          "stars": 52269,
+          "stars_today": 350
+        },
+        {
+          "full_name": "NousResearch/hermes-agent",
+          "stars": 270937,
+          "stars_today": 336
+        },
+        {
+          "full_name": "KKKKhazix/khazix-skills",
+          "stars": 23647,
+          "stars_today": 321
+        },
+        {
+          "full_name": "weave-os/router",
+          "stars": 6195,
+          "stars_today": 293
         },
         {
           "full_name": "jub0t/Concat",
-          "stars": 26477,
-          "stars_today": 419
+          "stars": 26737,
+          "stars_today": 267
         },
         {
           "full_name": "MiniMax-AI/minimax-code",
-          "stars": 3269,
-          "stars_today": 413
+          "stars": 3459,
+          "stars_today": 263
         },
         {
-          "full_name": "genspark-ai/genoffice",
-          "stars": 14405,
-          "stars_today": 377
-        },
-        {
-          "full_name": "yetone/magpie",
-          "stars": 47885,
-          "stars_today": 370
-        },
-        {
-          "full_name": "garrytan/gstack",
-          "stars": 143565,
-          "stars_today": 290
-        },
-        {
-          "full_name": "ruvnet/RuView",
-          "stars": 107008,
-          "stars_today": 251
+          "full_name": "spin311/epic-free-games-claim",
+          "stars": 1024,
+          "stars_today": 262
         },
         {
           "full_name": "addyosmani/agent-skills",
-          "stars": 124163,
-          "stars_today": 248
+          "stars": 124324,
+          "stars_today": 250
         },
         {
-          "full_name": "google-research/harness2",
-          "stars": 28023,
-          "stars_today": 232
+          "full_name": "CopilotKit/OpenBot",
+          "stars": 15385,
+          "stars_today": 223
+        },
+        {
+          "full_name": "abhinavxd/libredesk",
+          "stars": 3694,
+          "stars_today": 220
+        },
+        {
+          "full_name": "Prism-Shadow/penguin-harness",
+          "stars": 3812,
+          "stars_today": 210
+        },
+        {
+          "full_name": "PurpleDoubleD/locally-uncensored",
+          "stars": 8116,
+          "stars_today": 204
+        },
+        {
+          "full_name": "MervinPraison/PraisonAI",
+          "stars": 10128,
+          "stars_today": 203
+        },
+        {
+          "full_name": "genspark-ai/genoffice",
+          "stars": 14582,
+          "stars_today": 187
         }
       ]
     }
