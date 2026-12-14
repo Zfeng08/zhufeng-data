@@ -1,136 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-12",
-      "repos": [
-        {
-          "full_name": "meta/astryx",
-          "stars": 25672,
-          "stars_today": 2776
-        },
-        {
-          "full_name": "sherlock-project/sherlock",
-          "stars": 110328,
-          "stars_today": 1483
-        },
-        {
-          "full_name": "we-promise/sure",
-          "stars": 13282,
-          "stars_today": 1078
-        },
-        {
-          "full_name": "anthropics/skills",
-          "stars": 193356,
-          "stars_today": 1032
-        },
-        {
-          "full_name": "addyosmani/agent-skills",
-          "stars": 116219,
-          "stars_today": 787
-        },
-        {
-          "full_name": "ranxianglei/billion-context",
-          "stars": 6941,
-          "stars_today": 710
-        },
-        {
-          "full_name": "vercel-labs/agent-browser",
-          "stars": 50093,
-          "stars_today": 708
-        },
-        {
-          "full_name": "homeassistant-ai/ha-mcp",
-          "stars": 7585,
-          "stars_today": 645
-        },
-        {
-          "full_name": "Alishahryar1/free-claude-code",
-          "stars": 68785,
-          "stars_today": 636
-        },
-        {
-          "full_name": "experientiallabs/experiential",
-          "stars": 16633,
-          "stars_today": 589
-        },
-        {
-          "full_name": "tokio-rs/topcoat",
-          "stars": 7137,
-          "stars_today": 451
-        },
-        {
-          "full_name": "anthropics/claude-quickstarts",
-          "stars": 20784,
-          "stars_today": 430
-        },
-        {
-          "full_name": "shadcn/improve",
-          "stars": 11228,
-          "stars_today": 361
-        },
-        {
-          "full_name": "ZhuLinsen/daily_stock_analysis",
-          "stars": 70824,
-          "stars_today": 278
-        },
-        {
-          "full_name": "soxoj/maigret",
-          "stars": 40441,
-          "stars_today": 260
-        },
-        {
-          "full_name": "garrytan/gbrain",
-          "stars": 32729,
-          "stars_today": 243
-        },
-        {
-          "full_name": "Anil-matcha/Open-Generative-AI",
-          "stars": 34203,
-          "stars_today": 238
-        },
-        {
-          "full_name": "ruvnet/RuView",
-          "stars": 104096,
-          "stars_today": 222
-        },
-        {
-          "full_name": "multica-ai/multica",
-          "stars": 55810,
-          "stars_today": 200
-        },
-        {
-          "full_name": "LibreSpark/LibreTV",
-          "stars": 24527,
-          "stars_today": 198
-        },
-        {
-          "full_name": "browser-use/browser-use",
-          "stars": 120791,
-          "stars_today": 172
-        },
-        {
-          "full_name": "GoogleChrome/modern-web-guidance-src",
-          "stars": 2068,
-          "stars_today": 159
-        },
-        {
-          "full_name": "rustdesk/rustdesk",
-          "stars": 129126,
-          "stars_today": 157
-        },
-        {
-          "full_name": "dream-num/univer",
-          "stars": 23347,
-          "stars_today": 138
-        },
-        {
-          "full_name": "NapNeko/NapCatQQ",
-          "stars": 12730,
-          "stars_today": 129
-        }
-      ]
-    },
-    {
       "date": "2026-11-13",
       "repos": [
         {
@@ -3897,6 +3767,136 @@
           "full_name": "openai/codex",
           "stars": 138203,
           "stars_today": 153
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "repos": [
+        {
+          "full_name": "twobirdsfly/Hentai-Park",
+          "stars": 14607,
+          "stars_today": 3388
+        },
+        {
+          "full_name": "heygen-com/hyperframes",
+          "stars": 103367,
+          "stars_today": 2731
+        },
+        {
+          "full_name": "Ray-lea/Argus",
+          "stars": 19518,
+          "stars_today": 2047
+        },
+        {
+          "full_name": "DietrichGebert/ponytail",
+          "stars": 212985,
+          "stars_today": 1692
+        },
+        {
+          "full_name": "mksglu/context-mode",
+          "stars": 40066,
+          "stars_today": 1524
+        },
+        {
+          "full_name": "BaaRai/ARTEX",
+          "stars": 41221,
+          "stars_today": 1170
+        },
+        {
+          "full_name": "tt-a1i/archify",
+          "stars": 110127,
+          "stars_today": 863
+        },
+        {
+          "full_name": "koala73/worldmonitor",
+          "stars": 94697,
+          "stars_today": 852
+        },
+        {
+          "full_name": "cloudflare/security-audit-skill",
+          "stars": 87535,
+          "stars_today": 849
+        },
+        {
+          "full_name": "abhinavxd/libredesk",
+          "stars": 4750,
+          "stars_today": 773
+        },
+        {
+          "full_name": "NousResearch/hermes-agent",
+          "stars": 272101,
+          "stars_today": 676
+        },
+        {
+          "full_name": "KeygraphHQ/shannon",
+          "stars": 53883,
+          "stars_today": 672
+        },
+        {
+          "full_name": "antoniaci/blackbird",
+          "stars": 11170,
+          "stars_today": 604
+        },
+        {
+          "full_name": "AlexsJones/llmfit",
+          "stars": 40625,
+          "stars_today": 553
+        },
+        {
+          "full_name": "Alishahryar1/free-claude-code",
+          "stars": 79789,
+          "stars_today": 500
+        },
+        {
+          "full_name": "spin311/epic-free-games-claim",
+          "stars": 1728,
+          "stars_today": 374
+        },
+        {
+          "full_name": "tashfeenahmed/freellmapi",
+          "stars": 65489,
+          "stars_today": 366
+        },
+        {
+          "full_name": "shiyu-coder/Kronos",
+          "stars": 49254,
+          "stars_today": 352
+        },
+        {
+          "full_name": "paperclipai/paperclip",
+          "stars": 121839,
+          "stars_today": 352
+        },
+        {
+          "full_name": "arjun988/blender-skills",
+          "stars": 7721,
+          "stars_today": 317
+        },
+        {
+          "full_name": "MervinPraison/PraisonAI",
+          "stars": 10468,
+          "stars_today": 312
+        },
+        {
+          "full_name": "zed-industries/gpui",
+          "stars": 6633,
+          "stars_today": 310
+        },
+        {
+          "full_name": "google-research/harness2",
+          "stars": 28741,
+          "stars_today": 304
+        },
+        {
+          "full_name": "CopilotKit/OpenBot",
+          "stars": 15758,
+          "stars_today": 283
+        },
+        {
+          "full_name": "Shubhamsaboo/awesome-llm-apps",
+          "stars": 148074,
+          "stars_today": 259
         }
       ]
     }
