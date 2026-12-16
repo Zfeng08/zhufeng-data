@@ -3774,129 +3774,129 @@
       "date": "2026-12-16",
       "repos": [
         {
+          "full_name": "BitterSecurity/Decepticon",
+          "stars": 17233,
+          "stars_today": 2615
+        },
+        {
           "full_name": "heygen-com/hyperframes",
-          "stars": 106475,
-          "stars_today": 3188
+          "stars": 107850,
+          "stars_today": 2126
         },
         {
           "full_name": "twobirdsfly/Hentai-Park",
-          "stars": 17229,
-          "stars_today": 2655
-        },
-        {
-          "full_name": "BitterSecurity/Decepticon",
-          "stars": 15690,
-          "stars_today": 1689
-        },
-        {
-          "full_name": "BaaRai/ARTEX",
-          "stars": 42708,
-          "stars_today": 1296
-        },
-        {
-          "full_name": "horizon-rust/horizon",
-          "stars": 13858,
-          "stars_today": 1215
-        },
-        {
-          "full_name": "mksglu/context-mode",
-          "stars": 41079,
-          "stars_today": 970
+          "stars": 18342,
+          "stars_today": 1859
         },
         {
           "full_name": "mattpocock/skills",
-          "stars": 348133,
-          "stars_today": 904
+          "stars": 349028,
+          "stars_today": 1313
         },
         {
-          "full_name": "debpalash/VoiceStudio",
-          "stars": 128444,
-          "stars_today": 826
+          "full_name": "BaaRai/ARTEX",
+          "stars": 43510,
+          "stars_today": 1303
         },
         {
-          "full_name": "cursor/plugins",
-          "stars": 25274,
-          "stars_today": 780
-        },
-        {
-          "full_name": "Alishahryar1/free-claude-code",
-          "stars": 80437,
-          "stars_today": 761
-        },
-        {
-          "full_name": "DietrichGebert/ponytail",
-          "stars": 213839,
-          "stars_today": 752
-        },
-        {
-          "full_name": "abhinavxd/libredesk",
-          "stars": 5300,
-          "stars_today": 702
-        },
-        {
-          "full_name": "NousResearch/hermes-agent",
-          "stars": 272926,
-          "stars_today": 671
+          "full_name": "horizon-rust/horizon",
+          "stars": 14505,
+          "stars_today": 1040
         },
         {
           "full_name": "danieldaeschle/rusty-teams",
-          "stars": 1747,
-          "stars_today": 616
+          "stars": 2266,
+          "stars_today": 830
         },
         {
-          "full_name": "KeygraphHQ/shannon",
-          "stars": 54414,
-          "stars_today": 608
-        },
-        {
-          "full_name": "obra/superpowers",
-          "stars": 338430,
-          "stars_today": 589
-        },
-        {
-          "full_name": "AlexsJones/llmfit",
-          "stars": 41130,
-          "stars_today": 529
-        },
-        {
-          "full_name": "openai/skills",
-          "stars": 30198,
-          "stars_today": 509
-        },
-        {
-          "full_name": "longbridge/gpui-kit",
-          "stars": 22963,
-          "stars_today": 490
-        },
-        {
-          "full_name": "microsoft/markitdown",
-          "stars": 202101,
-          "stars_today": 299
-        },
-        {
-          "full_name": "paperclipai/paperclip",
-          "stars": 122156,
-          "stars_today": 283
-        },
-        {
-          "full_name": "google-research/harness2",
-          "stars": 28996,
-          "stars_today": 246
+          "full_name": "mksglu/context-mode",
+          "stars": 41592,
+          "stars_today": 794
         },
         {
           "full_name": "openai/plugins",
-          "stars": 9106,
-          "stars_today": 232
+          "stars": 9535,
+          "stars_today": 621
         },
         {
-          "full_name": "openai/codex",
-          "stars": 138652,
-          "stars_today": 193
+          "full_name": "Zaneris/passenger",
+          "stars": 1684,
+          "stars_today": 521
         },
         {
-          "full_name": "AgnesAI-Labs/agnes-harness",
-          "stars": 4583,
-          "stars_today": 182
+          "full_name": "AlexsJones/llmfit",
+          "stars": 41250,
+          "stars_today": 486
+        },
+        {
+          "full_name": "yetone/magpie",
+          "stars": 49419,
+          "stars_today": 404
+        },
+        {
+          "full_name": "addyosmani/agent-skills",
+          "stars": 125189,
+          "stars_today": 348
+        },
+        {
+          "full_name": "commaai/openpilot",
+          "stars": 64731,
+          "stars_today": 314
+        },
+        {
+          "full_name": "rustdesk/rustdesk",
+          "stars": 135732,
+          "stars_today": 246
+        },
+        {
+          "full_name": "wshobson/agents",
+          "stars": 43798,
+          "stars_today": 203
+        },
+        {
+          "full_name": "t8y2/dbx",
+          "stars": 33526,
+          "stars_today": 191
+        },
+        {
+          "full_name": "anthropics/knowledge-work-plugins",
+          "stars": 38267,
+          "stars_today": 181
+        },
+        {
+          "full_name": "jamwithai/production-agentic-rag-course",
+          "stars": 10706,
+          "stars_today": 170
+        },
+        {
+          "full_name": "ardia-browser/ardia",
+          "stars": 4401,
+          "stars_today": 166
+        },
+        {
+          "full_name": "shanraisshan/claude-code-best-practice",
+          "stars": 70732,
+          "stars_today": 160
+        },
+        {
+          "full_name": "beenuar/AiSOC",
+          "stars": 9026,
+          "stars_today": 153
+        },
+        {
+          "full_name": "maboloshi/github-chinese",
+          "stars": 41010,
+          "stars_today": 136
+        },
+        {
+          "full_name": "motiondivision/motion",
+          "stars": 36727,
+          "stars_today": 128
+        },
+        {
+          "full_name": "zed-industries/zed",
+          "stars": 97013,
+          "stars_today": 103
         }
       ]
     }
