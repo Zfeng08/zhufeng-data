@@ -1,136 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-19",
-      "repos": [
-        {
-          "full_name": "google-research/paper-orchestra",
-          "stars": 4682,
-          "stars_today": 1524
-        },
-        {
-          "full_name": "pingdotgg/t3code",
-          "stars": 65684,
-          "stars_today": 1220
-        },
-        {
-          "full_name": "dream-num/univer",
-          "stars": 30221,
-          "stars_today": 1152
-        },
-        {
-          "full_name": "affaan-m/ECC",
-          "stars": 306835,
-          "stars_today": 1108
-        },
-        {
-          "full_name": "mvanhorn/last30days-skill",
-          "stars": 70391,
-          "stars_today": 1059
-        },
-        {
-          "full_name": "obra/superpowers",
-          "stars": 321568,
-          "stars_today": 822
-        },
-        {
-          "full_name": "Tencent/LoopForge",
-          "stars": 3961,
-          "stars_today": 821
-        },
-        {
-          "full_name": "Leonxlnx/taste-skill",
-          "stars": 118639,
-          "stars_today": 737
-        },
-        {
-          "full_name": "sveltejs/svelte",
-          "stars": 89725,
-          "stars_today": 692
-        },
-        {
-          "full_name": "jingyaogong/minimind",
-          "stars": 66589,
-          "stars_today": 687
-        },
-        {
-          "full_name": "alibaba/open-code-review",
-          "stars": 54266,
-          "stars_today": 622
-        },
-        {
-          "full_name": "getarcaneapp/arcane",
-          "stars": 10003,
-          "stars_today": 547
-        },
-        {
-          "full_name": "p-e-w/heretic",
-          "stars": 42077,
-          "stars_today": 515
-        },
-        {
-          "full_name": "ag-ui-protocol/ag-ui",
-          "stars": 20535,
-          "stars_today": 513
-        },
-        {
-          "full_name": "XiaoYouChR/Ghost-Downloader-3",
-          "stars": 12240,
-          "stars_today": 432
-        },
-        {
-          "full_name": "backnotprop/plannotator",
-          "stars": 13552,
-          "stars_today": 392
-        },
-        {
-          "full_name": "HKUDS/CLI-Anything",
-          "stars": 60105,
-          "stars_today": 389
-        },
-        {
-          "full_name": "agent-substrate/substrate",
-          "stars": 7692,
-          "stars_today": 377
-        },
-        {
-          "full_name": "google-labs-code/stitch-skills",
-          "stars": 10537,
-          "stars_today": 365
-        },
-        {
-          "full_name": "kajisho5/ffmpeg-skill",
-          "stars": 8101,
-          "stars_today": 338
-        },
-        {
-          "full_name": "n8n-io/n8n",
-          "stars": 211311,
-          "stars_today": 325
-        },
-        {
-          "full_name": "cursor/plugins",
-          "stars": 17372,
-          "stars_today": 314
-        },
-        {
-          "full_name": "NVIDIA/SkillEvaluator",
-          "stars": 3954,
-          "stars_today": 312
-        },
-        {
-          "full_name": "jquery/jquery",
-          "stars": 60083,
-          "stars_today": 266
-        },
-        {
-          "full_name": "astral-sh/uv",
-          "stars": 92353,
-          "stars_today": 258
-        }
-      ]
-    },
-    {
       "date": "2026-11-20",
       "repos": [
         {
@@ -3897,6 +3767,136 @@
           "full_name": "google-gemini/gemini-api-cli",
           "stars": 5557,
           "stars_today": 120
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "repos": [
+        {
+          "full_name": "NVIDIA/NOCA",
+          "stars": 6805,
+          "stars_today": 3282
+        },
+        {
+          "full_name": "Leonxlnx/cinetic",
+          "stars": 9498,
+          "stars_today": 1926
+        },
+        {
+          "full_name": "google/GNM",
+          "stars": 7343,
+          "stars_today": 1839
+        },
+        {
+          "full_name": "debpalash/VoiceStudio",
+          "stars": 133647,
+          "stars_today": 1640
+        },
+        {
+          "full_name": "openhackai/OpenHack",
+          "stars": 4414,
+          "stars_today": 1134
+        },
+        {
+          "full_name": "google-research/harness2",
+          "stars": 31890,
+          "stars_today": 941
+        },
+        {
+          "full_name": "p-e-w/heretic",
+          "stars": 49554,
+          "stars_today": 894
+        },
+        {
+          "full_name": "fastrepl/anarlog",
+          "stars": 12802,
+          "stars_today": 793
+        },
+        {
+          "full_name": "immich-app/immich",
+          "stars": 123495,
+          "stars_today": 758
+        },
+        {
+          "full_name": "sickn33/agentic-awesome-skills",
+          "stars": 53769,
+          "stars_today": 753
+        },
+        {
+          "full_name": "NVIDIA/garak",
+          "stars": 12138,
+          "stars_today": 678
+        },
+        {
+          "full_name": "affaan-m/ECC",
+          "stars": 326473,
+          "stars_today": 616
+        },
+        {
+          "full_name": "MengTo/Skills",
+          "stars": 12717,
+          "stars_today": 505
+        },
+        {
+          "full_name": "HiveForensics-AI/knolo-core",
+          "stars": 1284,
+          "stars_today": 471
+        },
+        {
+          "full_name": "ag-ui-protocol/ag-ui",
+          "stars": 23715,
+          "stars_today": 450
+        },
+        {
+          "full_name": "1jehuang/jcode",
+          "stars": 23555,
+          "stars_today": 442
+        },
+        {
+          "full_name": "pbakaus/impeccable",
+          "stars": 129418,
+          "stars_today": 400
+        },
+        {
+          "full_name": "deepseek-ai/3FS",
+          "stars": 11818,
+          "stars_today": 396
+        },
+        {
+          "full_name": "RinDig/icm-architect",
+          "stars": 14587,
+          "stars_today": 385
+        },
+        {
+          "full_name": "tashfeenahmed/freellmapi",
+          "stars": 67958,
+          "stars_today": 363
+        },
+        {
+          "full_name": "kalil0321/reverse-api-engineer",
+          "stars": 6823,
+          "stars_today": 341
+        },
+        {
+          "full_name": "HKUDS/Vibe-Trading",
+          "stars": 41958,
+          "stars_today": 311
+        },
+        {
+          "full_name": "JuliusBrussee/caveman",
+          "stars": 128146,
+          "stars_today": 234
+        },
+        {
+          "full_name": "ardia-browser/ardia",
+          "stars": 5443,
+          "stars_today": 225
+        },
+        {
+          "full_name": "anomalyco/rune",
+          "stars": 13729,
+          "stars_today": 221
         }
       ]
     }
