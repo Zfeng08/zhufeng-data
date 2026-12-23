@@ -1,136 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-20",
-      "repos": [
-        {
-          "full_name": "obra/superpowers",
-          "stars": 322386,
-          "stars_today": 2028
-        },
-        {
-          "full_name": "elementalsouls/Claude-BugHunter",
-          "stars": 13145,
-          "stars_today": 1349
-        },
-        {
-          "full_name": "google-research/paper-orchestra",
-          "stars": 5208,
-          "stars_today": 1196
-        },
-        {
-          "full_name": "affaan-m/ECC",
-          "stars": 307443,
-          "stars_today": 959
-        },
-        {
-          "full_name": "mvanhorn/last30days-skill",
-          "stars": 71072,
-          "stars_today": 954
-        },
-        {
-          "full_name": "HKUDS/CLI-Anything",
-          "stars": 60854,
-          "stars_today": 898
-        },
-        {
-          "full_name": "DietrichGebert/ponytail",
-          "stars": 195140,
-          "stars_today": 878
-        },
-        {
-          "full_name": "firecrawl/firecrawl",
-          "stars": 204615,
-          "stars_today": 825
-        },
-        {
-          "full_name": "getarcaneapp/arcane",
-          "stars": 10157,
-          "stars_today": 497
-        },
-        {
-          "full_name": "solidjs/solid",
-          "stars": 36844,
-          "stars_today": 459
-        },
-        {
-          "full_name": "microsoft/markitdown",
-          "stars": 197123,
-          "stars_today": 434
-        },
-        {
-          "full_name": "cursor/plugins",
-          "stars": 17665,
-          "stars_today": 384
-        },
-        {
-          "full_name": "mjmirza/app-store-compliance",
-          "stars": 2244,
-          "stars_today": 377
-        },
-        {
-          "full_name": "XiaoYouChR/Ghost-Downloader-3",
-          "stars": 13201,
-          "stars_today": 341
-        },
-        {
-          "full_name": "appwrite/appwrite",
-          "stars": 58421,
-          "stars_today": 325
-        },
-        {
-          "full_name": "sveltejs/svelte",
-          "stars": 89823,
-          "stars_today": 321
-        },
-        {
-          "full_name": "google-labs-code/stitch-skills",
-          "stars": 10841,
-          "stars_today": 302
-        },
-        {
-          "full_name": "Tencent/LoopForge",
-          "stars": 5160,
-          "stars_today": 276
-        },
-        {
-          "full_name": "cathrynlavery/diagram-design",
-          "stars": 68900,
-          "stars_today": 271
-        },
-        {
-          "full_name": "p-e-w/heretic",
-          "stars": 42267,
-          "stars_today": 252
-        },
-        {
-          "full_name": "anomalyco/opencode",
-          "stars": 228127,
-          "stars_today": 249
-        },
-        {
-          "full_name": "openvinotoolkit/openvino",
-          "stars": 11641,
-          "stars_today": 246
-        },
-        {
-          "full_name": "Imbad0202/academic-research-skills",
-          "stars": 57831,
-          "stars_today": 244
-        },
-        {
-          "full_name": "agent-substrate/substrate",
-          "stars": 7879,
-          "stars_today": 244
-        },
-        {
-          "full_name": "jingyaogong/minimind",
-          "stars": 67334,
-          "stars_today": 238
-        }
-      ]
-    },
-    {
       "date": "2026-11-21",
       "repos": [
         {
@@ -3897,6 +3767,136 @@
           "full_name": "anomalyco/rune",
           "stars": 13729,
           "stars_today": 221
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "repos": [
+        {
+          "full_name": "stablyai/orca",
+          "stars": 206094,
+          "stars_today": 2960
+        },
+        {
+          "full_name": "NVIDIA/NOCA",
+          "stars": 9624,
+          "stars_today": 2518
+        },
+        {
+          "full_name": "google/GNM",
+          "stars": 8538,
+          "stars_today": 2312
+        },
+        {
+          "full_name": "Leonxlnx/cinetic",
+          "stars": 10852,
+          "stars_today": 1949
+        },
+        {
+          "full_name": "Ray-lea/Argus",
+          "stars": 33463,
+          "stars_today": 1934
+        },
+        {
+          "full_name": "ruvnet/RuView",
+          "stars": 109868,
+          "stars_today": 1367
+        },
+        {
+          "full_name": "debpalash/VoiceStudio",
+          "stars": 134352,
+          "stars_today": 1362
+        },
+        {
+          "full_name": "openhackai/OpenHack",
+          "stars": 5251,
+          "stars_today": 1089
+        },
+        {
+          "full_name": "BaaRai/ARTEX",
+          "stars": 50154,
+          "stars_today": 1076
+        },
+        {
+          "full_name": "NVIDIA/garak",
+          "stars": 12663,
+          "stars_today": 1025
+        },
+        {
+          "full_name": "twobirdsfly/Hentai-Park",
+          "stars": 24609,
+          "stars_today": 1015
+        },
+        {
+          "full_name": "MengTo/Skills",
+          "stars": 13320,
+          "stars_today": 920
+        },
+        {
+          "full_name": "HKUDS/Vibe-Trading",
+          "stars": 42688,
+          "stars_today": 838
+        },
+        {
+          "full_name": "sickn33/agentic-awesome-skills",
+          "stars": 54382,
+          "stars_today": 828
+        },
+        {
+          "full_name": "fastrepl/anarlog",
+          "stars": 13442,
+          "stars_today": 802
+        },
+        {
+          "full_name": "affaan-m/ECC",
+          "stars": 327051,
+          "stars_today": 593
+        },
+        {
+          "full_name": "deepseek-ai/3FS",
+          "stars": 12314,
+          "stars_today": 568
+        },
+        {
+          "full_name": "ZhuLinsen/daily_stock_analysis",
+          "stars": 78581,
+          "stars_today": 568
+        },
+        {
+          "full_name": "google-research/harness2",
+          "stars": 32680,
+          "stars_today": 510
+        },
+        {
+          "full_name": "pbakaus/impeccable",
+          "stars": 129881,
+          "stars_today": 468
+        },
+        {
+          "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "stars": 167710,
+          "stars_today": 432
+        },
+        {
+          "full_name": "hacksider/Deep-Live-Cam",
+          "stars": 100967,
+          "stars_today": 417
+        },
+        {
+          "full_name": "wheresryan22/anatomy",
+          "stars": 32737,
+          "stars_today": 340
+        },
+        {
+          "full_name": "1jehuang/jcode",
+          "stars": 23818,
+          "stars_today": 338
+        },
+        {
+          "full_name": "earendil-works/pi",
+          "stars": 128696,
+          "stars_today": 321
         }
       ]
     }
