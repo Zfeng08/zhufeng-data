@@ -1,136 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-25",
-      "repos": [
-        {
-          "full_name": "elementalsouls/Claude-BugHunter",
-          "stars": 22125,
-          "stars_today": 1826
-        },
-        {
-          "full_name": "XiaoYouChR/Ghost-Downloader-3",
-          "stars": 17808,
-          "stars_today": 1092
-        },
-        {
-          "full_name": "HKUDS/CLI-Anything",
-          "stars": 65251,
-          "stars_today": 1074
-        },
-        {
-          "full_name": "obra/superpowers",
-          "stars": 326171,
-          "stars_today": 1003
-        },
-        {
-          "full_name": "firecrawl/firecrawl",
-          "stars": 209404,
-          "stars_today": 991
-        },
-        {
-          "full_name": "zhouxiaoka/autoclip",
-          "stars": 15824,
-          "stars_today": 980
-        },
-        {
-          "full_name": "mjmirza/app-store-compliance",
-          "stars": 6172,
-          "stars_today": 928
-        },
-        {
-          "full_name": "cathrynlavery/diagram-design",
-          "stars": 72498,
-          "stars_today": 802
-        },
-        {
-          "full_name": "jingyaogong/minimind",
-          "stars": 70652,
-          "stars_today": 727
-        },
-        {
-          "full_name": "mvanhorn/last30days-skill",
-          "stars": 74658,
-          "stars_today": 703
-        },
-        {
-          "full_name": "affaan-m/ECC",
-          "stars": 310423,
-          "stars_today": 675
-        },
-        {
-          "full_name": "DietrichGebert/ponytail",
-          "stars": 198385,
-          "stars_today": 586
-        },
-        {
-          "full_name": "toeverything/AFFiNE",
-          "stars": 78197,
-          "stars_today": 584
-        },
-        {
-          "full_name": "google-labs-code/stitch-skills",
-          "stars": 12816,
-          "stars_today": 403
-        },
-        {
-          "full_name": "Tracer-Cloud/opensre",
-          "stars": 15325,
-          "stars_today": 398
-        },
-        {
-          "full_name": "cursor/plugins",
-          "stars": 19385,
-          "stars_today": 360
-        },
-        {
-          "full_name": "FlashML-org/FreeVideo",
-          "stars": 4937,
-          "stars_today": 285
-        },
-        {
-          "full_name": "rustdesk/rustdesk",
-          "stars": 131383,
-          "stars_today": 269
-        },
-        {
-          "full_name": "anomalyco/opencode",
-          "stars": 229068,
-          "stars_today": 234
-        },
-        {
-          "full_name": "qqxpee/antigravity2-cn",
-          "stars": 2381,
-          "stars_today": 219
-        },
-        {
-          "full_name": "p-e-w/heretic",
-          "stars": 43111,
-          "stars_today": 207
-        },
-        {
-          "full_name": "multica-ai/multica",
-          "stars": 57861,
-          "stars_today": 207
-        },
-        {
-          "full_name": "earendil-works/pi",
-          "stars": 123790,
-          "stars_today": 204
-        },
-        {
-          "full_name": "microsoft/markitdown",
-          "stars": 198359,
-          "stars_today": 202
-        },
-        {
-          "full_name": "openvinotoolkit/openvino",
-          "stars": 12555,
-          "stars_today": 185
-        }
-      ]
-    },
-    {
       "date": "2026-11-26",
       "repos": [
         {
@@ -3897,6 +3767,136 @@
           "full_name": "meta/astryx",
           "stars": 37934,
           "stars_today": 183
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "repos": [
+        {
+          "full_name": "Panniantong/Agent-Reach",
+          "stars": 127660,
+          "stars_today": 1913
+        },
+        {
+          "full_name": "Thysrael/Horizon",
+          "stars": 21847,
+          "stars_today": 1579
+        },
+        {
+          "full_name": "HeyPuter/everything",
+          "stars": 15493,
+          "stars_today": 1529
+        },
+        {
+          "full_name": "kalil0321/reverse-api-engineer",
+          "stars": 14223,
+          "stars_today": 1242
+        },
+        {
+          "full_name": "thisnick/agent-wechat",
+          "stars": 2705,
+          "stars_today": 1183
+        },
+        {
+          "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "stars": 174148,
+          "stars_today": 1120
+        },
+        {
+          "full_name": "morluto/rea",
+          "stars": 513191,
+          "stars_today": 1019
+        },
+        {
+          "full_name": "opendatalab/MinerU",
+          "stars": 87648,
+          "stars_today": 963
+        },
+        {
+          "full_name": "affaan-m/ECC",
+          "stars": 330629,
+          "stars_today": 791
+        },
+        {
+          "full_name": "thesysdev/openui",
+          "stars": 27640,
+          "stars_today": 783
+        },
+        {
+          "full_name": "0x0funky/agent-sprite-forge",
+          "stars": 9723,
+          "stars_today": 770
+        },
+        {
+          "full_name": "sergebulaev/linkedin-skills",
+          "stars": 8385,
+          "stars_today": 675
+        },
+        {
+          "full_name": "google/or-tools",
+          "stars": 16195,
+          "stars_today": 649
+        },
+        {
+          "full_name": "future-agi/future-agi",
+          "stars": 7123,
+          "stars_today": 628
+        },
+        {
+          "full_name": "heygen-com/hyperframes",
+          "stars": 115227,
+          "stars_today": 606
+        },
+        {
+          "full_name": "alibaba/open-code-review",
+          "stars": 62187,
+          "stars_today": 534
+        },
+        {
+          "full_name": "google-gemini/demolab",
+          "stars": 11512,
+          "stars_today": 504
+        },
+        {
+          "full_name": "anhao/ai-pose-gallery-zh",
+          "stars": 12379,
+          "stars_today": 492
+        },
+        {
+          "full_name": "meta/astryx",
+          "stars": 38099,
+          "stars_today": 366
+        },
+        {
+          "full_name": "cheaper-inference/OmniRoute",
+          "stars": 97110,
+          "stars_today": 318
+        },
+        {
+          "full_name": "anthropics/claude-code-action",
+          "stars": 11238,
+          "stars_today": 287
+        },
+        {
+          "full_name": "huggingface/funes",
+          "stars": 1723,
+          "stars_today": 287
+        },
+        {
+          "full_name": "NVIDIA/warp",
+          "stars": 8361,
+          "stars_today": 230
+        },
+        {
+          "full_name": "yushui2022/Moltskin-Browser",
+          "stars": 1479,
+          "stars_today": 227
+        },
+        {
+          "full_name": "paperclipai/paperclip",
+          "stars": 124879,
+          "stars_today": 212
         }
       ]
     }
