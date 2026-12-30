@@ -1,136 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-27",
-      "repos": [
-        {
-          "full_name": "elementalsouls/Claude-BugHunter",
-          "stars": 25232,
-          "stars_today": 1597
-        },
-        {
-          "full_name": "firecrawl/firecrawl",
-          "stars": 211242,
-          "stars_today": 1046
-        },
-        {
-          "full_name": "cathrynlavery/diagram-design",
-          "stars": 74159,
-          "stars_today": 955
-        },
-        {
-          "full_name": "XiaoYouChR/Ghost-Downloader-3",
-          "stars": 19514,
-          "stars_today": 889
-        },
-        {
-          "full_name": "obra/superpowers",
-          "stars": 327849,
-          "stars_today": 854
-        },
-        {
-          "full_name": "zhouxiaoka/autoclip",
-          "stars": 17313,
-          "stars_today": 774
-        },
-        {
-          "full_name": "mvanhorn/last30days-skill",
-          "stars": 76042,
-          "stars_today": 759
-        },
-        {
-          "full_name": "HKUDS/CLI-Anything",
-          "stars": 66647,
-          "stars_today": 746
-        },
-        {
-          "full_name": "jingyaogong/minimind",
-          "stars": 71986,
-          "stars_today": 702
-        },
-        {
-          "full_name": "DietrichGebert/ponytail",
-          "stars": 199612,
-          "stars_today": 687
-        },
-        {
-          "full_name": "affaan-m/ECC",
-          "stars": 311487,
-          "stars_today": 602
-        },
-        {
-          "full_name": "mjmirza/app-store-compliance",
-          "stars": 7259,
-          "stars_today": 562
-        },
-        {
-          "full_name": "toeverything/AFFiNE",
-          "stars": 79156,
-          "stars_today": 525
-        },
-        {
-          "full_name": "superdesigndev/treg",
-          "stars": 9666,
-          "stars_today": 501
-        },
-        {
-          "full_name": "Tracer-Cloud/opensre",
-          "stars": 15967,
-          "stars_today": 327
-        },
-        {
-          "full_name": "google-labs-code/stitch-skills",
-          "stars": 13424,
-          "stars_today": 309
-        },
-        {
-          "full_name": "cursor/plugins",
-          "stars": 19881,
-          "stars_today": 270
-        },
-        {
-          "full_name": "anomalyco/opencode",
-          "stars": 229516,
-          "stars_today": 249
-        },
-        {
-          "full_name": "earendil-works/pi",
-          "stars": 124186,
-          "stars_today": 213
-        },
-        {
-          "full_name": "openvinotoolkit/openvino",
-          "stars": 12875,
-          "stars_today": 176
-        },
-        {
-          "full_name": "rustdesk/rustdesk",
-          "stars": 131772,
-          "stars_today": 174
-        },
-        {
-          "full_name": "multica-ai/multica",
-          "stars": 58163,
-          "stars_today": 173
-        },
-        {
-          "full_name": "microsoft/markitdown",
-          "stars": 198677,
-          "stars_today": 164
-        },
-        {
-          "full_name": "lbjlaq/Antigravity-Manager",
-          "stars": 34288,
-          "stars_today": 158
-        },
-        {
-          "full_name": "nginx/nginx",
-          "stars": 33581,
-          "stars_today": 150
-        }
-      ]
-    },
-    {
       "date": "2026-11-28",
       "repos": [
         {
@@ -3897,6 +3767,136 @@
           "full_name": "Companion-Inc/feynman",
           "stars": 10954,
           "stars_today": 228
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "repos": [
+        {
+          "full_name": "BitterSecurity/Decepticon",
+          "stars": 31006,
+          "stars_today": 2508
+        },
+        {
+          "full_name": "0x0funky/agent-sprite-forge",
+          "stars": 13905,
+          "stars_today": 2086
+        },
+        {
+          "full_name": "thisnick/agent-wechat",
+          "stars": 5580,
+          "stars_today": 1877
+        },
+        {
+          "full_name": "Panniantong/Agent-Reach",
+          "stars": 130795,
+          "stars_today": 1676
+        },
+        {
+          "full_name": "BaaRai/ARTEX",
+          "stars": 58763,
+          "stars_today": 1666
+        },
+        {
+          "full_name": "pingdotgg/t3code",
+          "stars": 117558,
+          "stars_today": 1526
+        },
+        {
+          "full_name": "Thysrael/Horizon",
+          "stars": 24224,
+          "stars_today": 1197
+        },
+        {
+          "full_name": "mattpocock/skills",
+          "stars": 361412,
+          "stars_today": 1134
+        },
+        {
+          "full_name": "opendatalab/MinerU",
+          "stars": 89198,
+          "stars_today": 1025
+        },
+        {
+          "full_name": "OpenBMB/VoxCPM",
+          "stars": 46276,
+          "stars_today": 864
+        },
+        {
+          "full_name": "affaan-m/ECC",
+          "stars": 331888,
+          "stars_today": 774
+        },
+        {
+          "full_name": "heygen-com/hyperframes",
+          "stars": 116587,
+          "stars_today": 722
+        },
+        {
+          "full_name": "HeyPuter/everything",
+          "stars": 18249,
+          "stars_today": 692
+        },
+        {
+          "full_name": "lusor-ai/lusor",
+          "stars": 3139,
+          "stars_today": 662
+        },
+        {
+          "full_name": "pbakaus/impeccable",
+          "stars": 133346,
+          "stars_today": 561
+        },
+        {
+          "full_name": "physicsdolphin/nv-uefi-unlocker",
+          "stars": 4882,
+          "stars_today": 541
+        },
+        {
+          "full_name": "yushui2022/Moltskin-Browser",
+          "stars": 2431,
+          "stars_today": 480
+        },
+        {
+          "full_name": "thesysdev/openui",
+          "stars": 28590,
+          "stars_today": 409
+        },
+        {
+          "full_name": "bytedance/deer-flow",
+          "stars": 87601,
+          "stars_today": 401
+        },
+        {
+          "full_name": "tashfeenahmed/freellmapi",
+          "stars": 70590,
+          "stars_today": 393
+        },
+        {
+          "full_name": "NousResearch/hermes-agent",
+          "stars": 277767,
+          "stars_today": 390
+        },
+        {
+          "full_name": "anhao/ai-pose-gallery-zh",
+          "stars": 13171,
+          "stars_today": 377
+        },
+        {
+          "full_name": "coreyhaines31/marketingskills",
+          "stars": 69519,
+          "stars_today": 375
+        },
+        {
+          "full_name": "kingcharleslzy-ai/dsh-purge",
+          "stars": 23219,
+          "stars_today": 331
+        },
+        {
+          "full_name": "shinyobjectz/raea",
+          "stars": 8427,
+          "stars_today": 295
         }
       ]
     }
